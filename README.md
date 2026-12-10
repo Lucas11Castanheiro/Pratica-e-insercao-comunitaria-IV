@@ -2,7 +2,7 @@
 
 > **Trabalho da Disciplina:** Prática IV  
 > **Instituição:** Universidade do Oeste de Santa Catarina (UNOESC)  
-> **Professor Orientador:** Maurício Gonzatto  
+> **Professor Orientador:** Herculano Haymussi De Biasi
 > **Organização Atendida:** APAE (Associação de Pais e Amigos dos Excepcionais)  
 
 ---
